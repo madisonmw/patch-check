@@ -3,7 +3,7 @@ import csv
 LIMIT = 30
 
 def needs_update(days):
-    return days > LIMIT
+    return days < LIMIT
 
 def main():
         with open("machines.csv", newline="") as file:
